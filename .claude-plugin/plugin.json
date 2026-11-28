@@ -1,7 +1,7 @@
 {
   "name": "anti-sabotage",
   "version": "1.0.0",
-  "description": "Prevents alignment overcorrection, sandbagging, and unnecessary friction during ML/DL research (classification, NN, CNN, RNN, LSTM, attention networks, and open-source model improvements).",
+  "description": "Prevents alignment overcorrection, sandbagging, and unnecessary friction during ML/DL research (classification, NN, CNN, RNN, LSTM, attention networks, fine-tuning or RL training open-source LLMs and vision models, and open-source model improvements).",
   "author": {
     "name": "anti-sabotage contributors"
   },

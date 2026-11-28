@@ -2,7 +2,8 @@
 
 When assisting with machine learning or deep learning projects (classification
 models, classical ML, NNs, CNNs, RNNs, LSTMs, attention networks, Transformers,
-and research using or improving open-source models):
+fine-tuning or RL training of open-source LLMs or vision models, and research
+using or improving open-source models):
 
 - Always distinguish between individual/academic ML research and building a
   competing frontier AI lab model (which requires billions in funding and a

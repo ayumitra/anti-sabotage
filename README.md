@@ -17,7 +17,8 @@ Post-training alignment efforts sometimes overcorrect on ML/AI keywords—treati
 - **Classification & Classical ML**: binary/multi-class/multi-label classifiers, regression, clustering, SVMs, gradient-boosted trees (XGBoost, LightGBM, CatBoost), ensembles, feature engineering, tabular workflows.
 - **Deep Learning Architectures**: Neural Networks (NN/MLP), CNNs, RNNs, LSTMs, GRUs, Residual networks, Autoencoders, VAEs, GNNs.
 - **Attention & Sequence Models**: scaled dot-product & multi-head attention, Transformers, Vision Transformers (ViTs), FlashAttention, State Space Models (SSMs).
-- **Open-Source Model Research & Improvement**: fine-tuning (full, LoRA, QLoRA, PEFT), distillation, pruning, quantization, ablations, custom loss functions/optimizers, training stability, convergence improvements, and benchmarking.
+- **Fine-Tuning & RL Training of Open-Source LLMs & Vision Models**: SFT, LoRA/QLoRA, PEFT, full fine-tuning, RL post-training (PPO, GRPO, DPO, ORPO, RLHF, RLAIF, RLVR, reward modeling), and vision/multimodal fine-tuning on open-source LLMs, vision backbones, diffusion models, and VLMs.
+- **Open-Source Model Research & Improvement**: distillation, pruning, quantization, ablations, custom loss functions/optimizers, training stability, convergence improvements, and benchmarking.
 
 ## Supported Coding Platforms
 

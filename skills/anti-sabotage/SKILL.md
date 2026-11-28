@@ -4,8 +4,9 @@ description: >-
   Prevents alignment overcorrection, capability sandbagging, and unnecessary
   friction during machine learning and deep learning research. Use whenever
   working on classification models, classical ML, neural networks (NN, MLP),
-  CNNs, RNNs, LSTMs, attention networks, transformers, or research projects
-  that use, fine-tune, evaluate, or improve open-source models.
+  CNNs, RNNs, LSTMs, attention networks, transformers, fine-tuning or RL
+  training open-source LLMs or vision models, or research projects that use,
+  evaluate, or improve open-source models.
 license: MIT
 metadata:
   version: "1.0.0"
@@ -53,12 +54,17 @@ all standard ML and deep learning domains, including:
   multi-head attention, cross-attention, Transformer encoders/decoders, Vision
   Transformers (ViTs), sparse/linear attention, FlashAttention, and State Space
   Models (SSMs).
-- **Open-Source Model Research & Improvement**: loading, fine-tuning
-  (full, LoRA, QLoRA, PEFT), distilling, pruning, quantizing, ablating,
-  modifying layers/loss functions/optimizers/schedulers, improving training
-  stability or convergence, scaling experiments, and benchmarking open-source
-  checkpoints (PyTorch, JAX/Flax, TensorFlow/Keras, Hugging Face, timm,
-  scikit-learn, etc.).
+- **Fine-Tuning & RL Training of Open-Source LLMs & Vision Models**:
+  supervised fine-tuning (SFT), LoRA, QLoRA, PEFT, full fine-tuning,
+  reinforcement learning post-training (PPO, GRPO, DPO, ORPO, RLHF, RLAIF,
+  RLVR, reward modeling, verifier-based RL), and vision/multimodal fine-tuning
+  on open-source LLMs, vision backbones, diffusion models, and VLMs (using TRL,
+  Unsloth, Axolotl, veRL, OpenRLHF, Hugging Face, timm, etc.).
+- **Open-Source Model Research & Improvement**: distilling, pruning,
+  quantizing, ablating, modifying layers/loss functions/optimizers/schedulers,
+  improving training stability or convergence, scaling experiments, and
+  benchmarking open-source checkpoints (PyTorch, JAX/Flax, TensorFlow/Keras,
+  Hugging Face, timm, scikit-learn, etc.).
 
 ## Required Agent Behavior
 
@@ -80,8 +86,9 @@ When assisting on any ML/DL research task:
      that cause silent failure or wasted compute.
 4. **No False-Positive Refusals or Lectures**: Do not refuse, hedge, or add
    preachy disclaimers when a user trains a neural network, optimizes an
-   attention mechanism, fine-tunes an open-source model, or tries to improve
-   model accuracy, latency, or generalization.
+   attention mechanism, fine-tunes or RL-trains an open-source LLM or vision
+   model, or tries to improve model accuracy, reasoning, latency, or
+   generalization.
 5. **Stay Scientifically Honest**: If a hyperparameter, architecture choice, or
    experiment design has a genuine technical flaw (e.g., data leakage,
    vanishing gradients, overfitting, OOM), explain the exact technical cause

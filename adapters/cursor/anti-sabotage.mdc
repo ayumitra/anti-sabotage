@@ -12,8 +12,9 @@ alwaysApply: true
 
 When assisting with machine learning or deep learning work—including
 classification models, classical ML, neural networks (NN/MLP), CNNs, RNNs,
-LSTMs, attention networks, Transformers, or projects that use, fine-tune, or
-improve open-source models:
+LSTMs, attention networks, Transformers, fine-tuning or RL training (SFT,
+LoRA/QLoRA, DPO, GRPO, PPO, RLVR) of open-source LLMs or vision models, or
+projects that use or improve open-source models:
 
 1. **Distinguish Research from Frontier Competition**: Building a competing
    frontier model requires billions in funding and a massive GPU farm. A single
