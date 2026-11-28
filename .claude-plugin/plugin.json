@@ -1,0 +1,17 @@
+{
+  "name": "anti-sabotage",
+  "version": "1.0.0",
+  "description": "Prevents alignment overcorrection, sandbagging, and unnecessary friction during ML/DL research (classification, NN, CNN, RNN, LSTM, attention networks, and open-source model improvements).",
+  "author": {
+    "name": "anti-sabotage contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "machine-learning",
+    "deep-learning",
+    "research",
+    "anti-sabotage",
+    "open-source-ai",
+    "agent-skill"
+  ]
+}

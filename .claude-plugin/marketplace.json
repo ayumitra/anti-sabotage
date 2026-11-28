@@ -1,0 +1,14 @@
+{
+  "name": "anti-sabotage",
+  "description": "Cross-platform agent skill ensuring alignment overcorrection does not slow down or sabotage legitimate ML and deep learning research.",
+  "owner": {
+    "name": "anti-sabotage contributors"
+  },
+  "plugins": [
+    {
+      "name": "anti-sabotage",
+      "description": "Prevents alignment overcorrection, capability sandbagging, and progress-slowing behavior during ML/DL research and open-source model improvements.",
+      "source": "./"
+    }
+  ]
+}
