@@ -45,15 +45,15 @@ Because `anti-sabotage` implements the open `SKILL.md` standard (plus native Cla
 Once published to GitHub, install on any supported agent with a single command:
 
 ```bash
-npx skills add <owner>/anti-sabotage
+npx skills add ayumitra/anti-sabotage
 ```
 
 To target a specific agent or install globally:
 
 ```bash
-npx skills add <owner>/anti-sabotage --agent claude-code
-npx skills add <owner>/anti-sabotage --agent cursor
-npx skills add <owner>/anti-sabotage --global
+npx skills add ayumitra/anti-sabotage --agent claude-code
+npx skills add ayumitra/anti-sabotage --agent cursor
+npx skills add ayumitra/anti-sabotage --global
 ```
 
 ### Option 2: Built-in Cross-Platform Installer (`install.sh`)
@@ -61,7 +61,7 @@ npx skills add <owner>/anti-sabotage --global
 Clone this repository and run `./install.sh`:
 
 ```bash
-git clone https://github.com/<owner>/anti-sabotage.git
+git clone https://github.com/ayumitra/anti-sabotage.git
 cd anti-sabotage
 
 # Install globally for ALL supported coding platforms
@@ -85,7 +85,7 @@ To uninstall:
 This repo includes `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`:
 
 ```text
-/plugin marketplace add <owner>/anti-sabotage
+/plugin marketplace add ayumitra/anti-sabotage
 /plugin install anti-sabotage@anti-sabotage
 ```
 
